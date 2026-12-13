@@ -51,8 +51,8 @@ h1,#sep{
 }
 button{
     background-color: #000000;
-    box-shadow: #ff5900;
     border-radius: 15px;
+    color: antiquewhite;
 }
 
 #me{
